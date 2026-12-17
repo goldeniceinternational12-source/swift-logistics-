@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SwiftTrack Logistics provides reliable delivery, shipping and logistics services.">
+    <title>SwiftTrack Logistics | Fast & Reliable Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header" id="top">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-icon">S</span>
+                SWIFT<span>TRACK</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#coverage">Coverage</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#tracking" class="nav-cta">Track Shipment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <p class="eyebrow">DELIVERING TRUST, EVERY MILE</p>
+                <h1>YOUR PACKAGE.<br><span>OUR PRIORITY.</span></h1>
+                <p class="hero-description">
+                    Fast, secure and dependable logistics solutions.
+                    We move your packages and business forward with confidence.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#tracking" class="btn btn-primary">Track Your Package</a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+                <div class="hero-note">
+                    <span class="note-dot"></span>
+                    Reliable delivery solutions for individuals and businesses
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick benefits -->
+        <section class="benefits">
+            <div class="benefit">
+                <span class="benefit-icon">↗</span>
+                <div><h3>Fast Delivery</h3><p>Timely package delivery</p></div>
+            </div>
+            <div class="benefit">
+                <span class="benefit-icon">◇</span>
+                <div><h3>Secure Handling</h3><p>Your items matter to us</p></div>
+            </div>
+            <div class="benefit">
+                <span class="benefit-icon">◎</span>
+                <div><h3>Easy Tracking</h3><p>Follow your shipment</p></div>
+            </div>
+            <div class="benefit">
+                <span class="benefit-icon">♧</span>
+                <div><h3>Customer Support</h3><p>We're here to help</p></div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section services" id="services">
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT WE DO</p>
+                <h2>LOGISTICS SOLUTIONS <span>BUILT FOR YOU</span></h2>
+                <p>From small parcels to business deliveries, we make moving goods easier.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card reveal">
+                    <div class="service-icon">📦</div>
+                    <h3>Package Delivery</h3>
+                    <p>Reliable pickup and delivery of parcels, documents and personal items.</p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">🚚</div>
+                    <h3>Express Delivery</h3>
+                    <p>Priority delivery options for time-sensitive shipments and urgent orders.</p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">🏢</div>
+                    <h3>Business Logistics</h3>
+                    <p>Delivery support for businesses, retailers and growing online stores.</p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">🌍</div>
+                    <h3>Interstate Shipping</h3>
+                    <p>Move packages between supported cities with dependable logistics support.</p>
+                    <a href="#contact">Enquire now →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tracking -->
+        <section class="tracking-section section" id="tracking">
+            <div class="tracking-layout">
+                <div class="tracking-copy reveal">
+                    <p class="eyebrow">SHIPMENT TRACKING</p>
+                    <h2>WHERE IS YOUR <span>PACKAGE?</span></h2>
+                    <p>
+                        Enter your tracking number below to see a demonstration
+                        of how shipment progress can be displayed.
+                    </p>
+                    <div class="tracking-points">
+                        <p>✓ Easy-to-understand shipment updates</p>
+                        <p>✓ View delivery progress</p>
+                        <p>✓ Check your package status</p>
+                    </div>
+                </div>
+
+                <div class="tracking-box reveal">
+                    <div class="tracking-box-heading">
+                        <span class="tracking-symbol">⌖</span>
+                        <div>
+                            <h3>Track a Shipment</h3>
+                            <p>Enter your tracking ID to continue</p>
+                        </div>
+                    </div>
+
+                    <form id="trackingForm" class="tracking-form">
+                        <label for="trackingNumber">Tracking Number</label>
+                        <div class="tracking-input-row">
+                            <input type="text" id="trackingNumber"
+                                placeholder="e.g. SWIFT1001" required>
+                            <button type="submit" class="btn btn-primary">Track</button>
+                        </div>
+                    </form>
+
+                    <div id="trackingResult" class="tracking-result" aria-live="polite">
+                        <p class="tracking-hint">Try SWIFT1001, SWIFT1002 or SWIFT1003 to see sample tracking results.</p>
+                    </div>
+                    <p class="demo-note">Demo interface — sample tracking information only.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coverage -->
+        <section class="section coverage" id="coverage">
+            <div class="section-heading reveal">
+                <p class="eyebrow">OUR REACH</p>
+                <h2>DELIVERING ACROSS <span>LOCATIONS</span></h2>
+                <p>We aim to connect people and businesses across our service areas.</p>
+            </div>
+
+            <div class="coverage-grid">
+                <div class="coverage-card reveal">
+                    <span>01</span><h3>Port Harcourt</h3><p>City and surrounding communities</p>
+                </div>
+                <div class="coverage-card reveal">
+                    <span>02</span><h3>Lagos</h3><p>Selected commercial districts</p>
+                </div>
+                <div class="coverage-card reveal">
+                    <span>03</span><h3>Abuja</h3><p>Selected areas within the capital</p>
+                </div>
+                <div class="coverage-card reveal">
+                    <span>04</span><h3>Owerri</h3><p>Selected delivery locations</p>
+                </div>
+                <div class="coverage-card reveal">
+                    <span>05</span><h3>Enugu</h3><p>Selected delivery locations</p>
+                </div>
+                <div class="coverage-card reveal">
+                    <span>06</span><h3>Other Locations</h3><p>Contact us to confirm availability</p>
+                </div>
+            </div>
+            <p class="coverage-note">Coverage shown is illustrative. Contact the company to confirm current delivery availability.</p>
+        </section>
+
+        <!-- About -->
+        <section class="about section" id="about">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1000"
+                    alt="Logistics warehouse with packages">
+                <div class="image-label">MOVING YOUR WORLD FORWARD</div>
+            </div>
+
+            <div class="about-content reveal">
+                <p class="eyebrow">ABOUT SWIFTTRACK</p>
+                <h2>WE MOVE MORE THAN <span>PACKAGES.</span></h2>
+                <p>
+                    SwiftTrack Logistics is a delivery and logistics company concept
+                    focused on making shipping simple, dependable and convenient.
+                    We believe every delivery represents a promise that deserves care.
+                </p>
+                <p>
+                    Our goal is to help individuals and businesses move goods with
+                    confidence through dependable service, clear communication
+                    and customer-focused support.
+                </p>
+                <a href="#contact" class="btn btn-primary">Talk to Our Team</a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="section-heading reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>HAVE A DELIVERY <span>QUESTION?</span></h2>
+                <p>Send an enquiry and our team can assist you.</p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-info reveal">
+                    <h3>Contact Information</h3>
+                    <p>Reach out to ask about delivery options, service coverage or business logistics.</p>
+                    <div class="contact-detail"><span>☎</span><div><strong>Phone</strong><p>+234 706 860 9938</p></div></div>
+                    <div class="contact-detail"><span>✉</span><div><strong>Email</strong><p>info@swifttrack.example</p></div></div>
+                    <div class="contact-detail"><span>⌖</span><div><strong>Office</strong><p>Port Harcourt, Rivers State, Nigeria</p></div></div>
+                    <div class="contact-detail"><span>◷</span><div><strong>Working Hours</strong><p>Monday - Saturday, 8 AM - 6 PM</p></div></div>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" placeholder="Your phone number" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" placeholder="Your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="enquiryType">Enquiry Type</label>
+                        <select id="enquiryType" required>
+                            <option value="">Choose an enquiry</option>
+                            <option>Package Delivery</option>
+                            <option>Business Logistics</option>
+                            <option>Delivery Coverage</option>
+                            <option>Shipment Tracking</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea id="contactMessage" rows="4" placeholder="How can we help?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">Send Enquiry</button>
+                    <p id="contactMessageStatus" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo"><span class="logo-icon">S</span> SWIFT<span>TRACK</span></a>
+        <p>Delivering trust, every mile.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#tracking">Track Shipment</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">© <span id="year"></span> SwiftTrack Logistics. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
